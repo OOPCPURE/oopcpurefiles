@@ -28,7 +28,7 @@
  *     every build level, because the field order already removed the padding.
  *
  * Normative statement: Standard section 14.8 (Instance Alignment). Enforced by
- * case C07 of standard/conformance/oopc_conformance.c, which fails the build
+ * case C07 of the conformance suite, which fails the build
  * if the alignment ever drops below 4.
  *
  * @par Role
