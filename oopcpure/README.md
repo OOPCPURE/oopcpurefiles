@@ -38,4 +38,4 @@ cc -std=c17 -Wall -Wextra -c -Ioopcpure/runtime oopcpure/runtime/ExecManagerClas
 
 ## Contact
 
-contact@oopcpure.com
+talkwithus@oopcpure.com
