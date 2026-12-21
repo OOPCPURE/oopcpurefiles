@@ -12,13 +12,35 @@ The extension runs the OOPCpure tools (plain Python, no packages to install) tha
 
 ## Install
 
-Download `oopcpure-0.5.22.vsix` from the Extensions tab of the guide (www.oopcpure.com), then:
+Download `oopcpure-0.5.22.vsix` from the Extensions tab of the guide (www.oopcpure.com). Your browser saves it
+in the Downloads folder. No `sudo`: extensions belong to your user.
+
+**Without a terminal:** in VS Code press `Ctrl+Shift+X`, click the `...` menu, choose **Install from VSIX...**
+and pick the file in Downloads.
+
+**With one command:** `code` reads the file from the folder the terminal is in, so first go to Downloads
+(the `;` runs the second command right after the first):
 
 ```sh
-code --install-extension oopcpure-0.5.22.vsix --force
+# Linux (bash, zsh or PowerShell)
+cd "$(xdg-user-dir DOWNLOAD)"; code --install-extension oopcpure-0.5.22.vsix --force
+
+# macOS (zsh or bash)
+cd ~/Downloads; code --install-extension oopcpure-0.5.22.vsix --force
 ```
 
-Or in VS Code: Extensions view, `...` menu, **Install from VSIX...**.
+```powershell
+# Windows (PowerShell)
+cd ~\Downloads; code --install-extension oopcpure-0.5.22.vsix --force
+```
+
+If the browser renamed the file (for example `oopcpure-0.5.22 (1).vsix`), this line installs the newest
+`oopcpure*.vsix` of the Downloads folder instead (PowerShell, any system):
+
+```powershell
+code --install-extension (Get-ChildItem "$HOME/Downloads/oopcpure*.vsix" | Sort-Object LastWriteTime -Descending | Select-Object -First 1).FullName --force
+```
+
 Open a folder with `Class_*.c` and `Class_*.h` files. When VS Code asks whether you trust the folder,
 answer **Yes**: in Restricted Mode the extension is disabled.
 
