@@ -75,4 +75,4 @@ The last line is `== RESULT: 5529 passed, 0 failed ==`.
 
 ## Author and contact
 
-Celso de Oliveira, OOPCpure Laboratories. <celso.olvra@oopcpure.com>, <talkwithus@gmail.com>.
+Celso de Oliveira, OOPCpure Laboratories. <celso.olvra@oopcpure.com>, <talkwithus@oopcpure.com>.
