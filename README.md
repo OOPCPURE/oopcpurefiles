@@ -4,7 +4,7 @@ Reference files of the OOPCpure standard: object-oriented programming for pure C
 (ISO C17), for embedded firmware. Maintained by OOPCpure Laboratories.
 Licensed under the Zlib license (see `LICENSE`).
 
-Guide, tutorial and map of the concepts: the **Guide** page of the OOPCpure site, `www.oopcpure.com/guide/`.
+Guide, tutorial and map of the concepts: the **Guide** page of the OOPCpure site, `www.oopcpure.com`.
 
 ## Layout
 
