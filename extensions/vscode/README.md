@@ -1,0 +1,70 @@
+# OOPCpure for VS Code
+
+The OOPCpure checker inside VS Code: findings appear in the **Problems** panel with a clickable
+`file:line:column`, safe fixes apply with one click, and new classes come from a template.
+The extension runs the OOPCpure tools (plain Python, no packages to install) that are bundled in it.
+
+## Requirements
+
+- VS Code 1.75 or later.
+- Python 3.8 or later on the `PATH` (`python`, `py` or `python3`). The extension tries them in this order;
+  `oopcpure.pythonPath` sets one explicitly.
+
+## Install
+
+Download `oopcpure-0.5.22.vsix` from the Extensions tab of the guide (www.oopcpure.com), then:
+
+```sh
+code --install-extension oopcpure-0.5.22.vsix --force
+```
+
+Or in VS Code: Extensions view, `...` menu, **Install from VSIX...**.
+Open a folder with `Class_*.c` and `Class_*.h` files. When VS Code asks whether you trust the folder,
+answer **Yes**: in Restricted Mode the extension is disabled.
+
+## Commands
+
+| Command | Shortcut | What it does |
+|---|---|---|
+| OOPCpure: Run Checker (project) | `Ctrl+Alt+O` then `P` | checks the class modules of the folder |
+| OOPCpure: Run Checker (current file) | `Ctrl+Alt+O` then `C` | checks the open file in full |
+| OOPCpure: Autofix (current file) | `Ctrl+Alt+O` then `F` | applies every decidable fix |
+| OOPCpure: Guideline Compliance Summary | `Ctrl+Alt+O` then `G` | opens the summary report |
+| OOPCpure: New Class | `Ctrl+Alt+O` then `N` | creates `Class_<Name>.h` and `.c` from the template |
+| OOPCpure: Fix file names | `Ctrl+Alt+O` then `R` | renames module files and rewrites their `#include` lines |
+| OOPCpure: Help (commands and shortcuts) | `Ctrl+Alt+O` then `H` | lists every command with its shortcut |
+
+Each fixable finding also shows a CodeLens above the line and a Quick Fix (`Ctrl+.`) that applies only that
+fix. The action **OOPCpure: Fix all in file** (`source.fixAll`) can run on save:
+
+```json
+"editor.codeActionsOnSave": { "source.fixAll": true }
+```
+
+The checker saves the open files first, so it never reports findings from an older copy of the file.
+The message that follows each run states the scope that ran, the build level and how many files were read.
+
+## Settings
+
+| Key | Default | Meaning |
+|---|---|---|
+| `oopcpure.pythonPath` | `python` | Python interpreter |
+| `oopcpure.toolsPath` | empty | folder with the OOPCpure tools; empty uses the tools bundled in the extension |
+| `oopcpure.checkPaths` | `source` | folder the project check reads |
+| `oopcpure.level` | `DEV` | `HOM` and `PROD` turn Required findings into errors |
+| `oopcpure.checkAllFiles` | `false` | the project check reads every `.c` and `.h` file, not only `Class_*` |
+
+## Scope of the project check
+
+*Run Checker (project)* reads the class modules (`Class_*.c` and `Class_*.h`). A file that uses the class
+macros but has the wrong name gets only the file-name check. *Run Checker (current file)* checks any open file.
+Turn on `oopcpure.checkAllFiles` to read every `.c` and `.h` file of the folder.
+
+## Verified
+
+The extension passes its 51-case battery inside VS Code 1.151.0 (2026-12-20), run on the packaged `.vsix`.
+
+## Licence and author
+
+Zlib. Copyright (c) 2026 OOPCpure Laboratories Inc. Author: Celso de Oliveira,
+<celso.olvra@oopcpure.com>, <talkwithus@oopcpure.com>.
