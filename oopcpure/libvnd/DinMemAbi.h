@@ -3,7 +3,7 @@
  * @file    DinMemAbi.h
  * @brief   DinMem on-block ABI -- the packed layouts and tag/geometry constants
  *          shared by the OOPCpure @c Class_DinMem allocator and its callers.
- * @author  Celso de Oliveira <celso.olvra@oopcpure.com>, <talkwithus@oopcpure.com>
+ * @author  Celso de Oliveira <celso.olvra@oopcpure.com>, <talkwithus@gmail.com>
  *
  * @par Origin / Authorship
  * Curated OOPCpure ABI header carrying ONLY the definitions the converted

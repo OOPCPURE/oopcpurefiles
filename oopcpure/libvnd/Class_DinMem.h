@@ -2,7 +2,7 @@
 /**
  * @file    Class_DinMem.h
  * @brief   DinMemClass -- OOPCpure bitmap (heap-less) dynamic memory manager.
- * @author  Celso de Oliveira <celso.olvra@oopcpure.com>, <talkwithus@oopcpure.com>
+ * @author  Celso de Oliveira <celso.olvra@oopcpure.com>, <talkwithus@gmail.com>
  * @version 1
  *
  * @par Origin

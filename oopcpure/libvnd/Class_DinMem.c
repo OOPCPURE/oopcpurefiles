@@ -2,7 +2,7 @@
 /**
  * @file    Class_DinMem.c
  * @brief   OOPCpure bitmap (heap-less) dynamic memory manager -- implementation.
- * @author  Celso de Oliveira <celso.olvra@oopcpure.com>, <talkwithus@oopcpure.com>
+ * @author  Celso de Oliveira <celso.olvra@oopcpure.com>, <talkwithus@gmail.com>
  *
  * @par Origin
  * OOPCpure conversion of the legacy VNDBS @c DinMemManager (UFMG, 2012). The

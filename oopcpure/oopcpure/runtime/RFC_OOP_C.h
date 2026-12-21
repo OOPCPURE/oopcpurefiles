@@ -17,7 +17,7 @@
  * SPDX-License-Identifier: Zlib
  * Copyright (c) 2026 OOPCpure Laboratories Inc.
  *
- * Project: OOPCpure  -- https://www.oopcpure.com  <talkwithus@oopcpure.com>
+ * Project: OOPCpure  -- https://www.oopcpure.com  <talkwithus@gmail.com>
  * Company: OOPCpure Laboratories
  *          -- https://www.oopcpurelaboratories.com
  *          <celso.olvra@oopcpure.com>
