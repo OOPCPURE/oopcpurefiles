@@ -14,7 +14,9 @@ Guide, tutorial and map of the concepts: the **Guide** page of the OOPCpure site
 | `oopcpure/libvnd/` | LibVnd: libc-free memory and string functions (`Mem*`, `Setmem*`, `Str*`), the classes `Class_DinMem`, `Class_QuickSort`, `Class_BinarySearch`, `ExecManager.{c,h}`, and the test suite in `oopcpure/libvnd/test/` |
 | `oopcpure/examples/` | Five conformant classes (`Class_Counter`, `Class_Sensor`, `Class_SensorNameTest`, `Class_TempProbe`, `Class_Ui`) and the driver `test_counter.c` |
 | `oopcpure/oopcpure/runtime/` | A second copy of the runtime, identical to `oopcpure/runtime/` |
-| `extensions/vscode/` | The VS Code extension: `oopcpure-0.5.23.vsix` and its README |
+| `extensions/vscode/` | The VS Code extension: `oopcpure-0.5.25.vsix` and its README |
+| `extensions/eclipse/` | The Eclipse CDT plug-in for Eclipse, Simplicity Studio, Code Composer Studio and MCUXpresso IDE: `com.oopcpure.cdt_0.1.1.v20261221.jar` and its README |
+| `extensions/simplicity/` | The Simplicity Studio SDK extension (Software Components `oopcpure_runtime` and `oopcpure_libvnd`): `oopcpure-simplicity-extension.zip` and its README |
 
 ## The runtime: `oopcpure/runtime/`
 
